@@ -13,7 +13,7 @@
 
 ## Updates
 
-- 2026/12/20: 🔥 YOLOv13 has been accepted to TMM 2026
+- 2026/12/20: 🔥 YOLOv13 has been accepted to IEEE Transactions on Multimedia (TMM)!
 
 - 2025/11/18: [A Demo and Tutorial of YOLOv13](https://app.hyper.ai/console/public/tutorials/NIC3cpjlw7u) is online. Thanks to [HyperAI](https://hyper.ai/cn)!
 
