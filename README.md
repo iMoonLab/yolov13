@@ -2,7 +2,6 @@
     <img src="assets/icon.png" width="110" style="margin-bottom: 0.2;"/>
 <p>
 <h2 align="center">YOLOv13: Real-Time Object Detection with Hypergraph-Enhanced Adaptive Visual Perception</h2>
-<p align="center">Accepted for publication in <strong>IEEE Transactions on Multimedia (TMM)</strong></p>
 
 [![arXiv](https://img.shields.io/badge/arXiv-Paper-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2506.17733)
 [![iMoonLab](https://img.shields.io/badge/iMoonLab-Homepage-blueviolet?logo=github&logoColor=white)](https://github.com/iMoonLab)
@@ -14,7 +13,7 @@
 
 ## Updates
 
-- 2026/12/21: YOLOv13 has been **accepted for publication in IEEE Transactions on Multimedia (TMM)** as a regular paper. The [arXiv preprint](https://arxiv.org/abs/2506.17733) remains available.
+- 2026/12/20: 🔥 YOLOv13 has been accepted to TMM 2026
 
 - 2025/11/18: [A Demo and Tutorial of YOLOv13](https://app.hyper.ai/console/public/tutorials/NIC3cpjlw7u) is online. Thanks to [HyperAI](https://hyper.ai/cn)!
 
